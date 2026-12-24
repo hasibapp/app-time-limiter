@@ -1,0 +1,101 @@
+<resources>
+    <string name="app_name">One Google</string>
+    <string name="accessibility_service_label">One Google Guard</string>
+    <string name="accessibility_service_description">Monitors foreground app and window transitions, logs filtered system packages for diagnostics, and immediately returns to the Home screen when a user-configured daily app time limit has been reached. System Settings and Home launchers are always protected.</string>
+
+    <!-- Toolbar & Menu -->
+    <string name="action_refresh">Refresh</string>
+    <string name="action_toggle_theme">Toggle dark or light theme</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_reset_all">Reset All Limits</string>
+    <string name="settings_sheet_title">Settings &amp; Protection</string>
+    <string name="toolbar_subtitle_format">%1$d limited • %2$d apps</string>
+
+    <!-- Permissions & Setup Section -->
+    <string name="setup_section_title">Permissions &amp; Background Protection</string>
+    <string name="setup_section_subtitle">Enable these permissions so daily limits stay active reliably</string>
+    <string name="perm_usage_access_title">Usage Access</string>
+    <string name="perm_usage_access_desc">Required to read today\'s app usage time</string>
+    <string name="perm_accessibility_title">Accessibility Service</string>
+    <string name="perm_accessibility_desc">Instantly returns to Home when limit is reached</string>
+    <string name="perm_battery_title">Battery Optimization</string>
+    <string name="perm_battery_desc">Disable restrictions so OEMs keep the guard alive</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_not_granted">Not Granted</string>
+    <string name="status_unrestricted">Unrestricted</string>
+    <string name="status_optimized">Optimized</string>
+    <string name="btn_grant">Enable</string>
+    <string name="btn_configure">Open Settings</string>
+
+    <!-- Background Apps & Websites Feature -->
+    <string name="bg_section_title">Background Apps &amp; Websites</string>
+    <string name="bg_section_subtitle">Inspect recently active background apps, browsers &amp; visited domains</string>
+    <string name="bg_summary_format">%1$d recent apps • %2$d browsers</string>
+    <string name="bg_summary_grant_hint">Tap View to inspect installed browsers &amp; recent apps</string>
+    <string name="btn_view_background">View &amp; Stop</string>
+    <string name="bg_restriction_notice">Android does not allow third-party apps to silently force-stop other apps. Tap Stop to open System App Info, then tap Force stop (or close browser tabs) cleanly.</string>
+    <string name="bg_tip_guide">Quick tip: For browsers showing a recent website, close that tab inside the browser or tap Stop → Force stop to shut down background sessions.</string>
+    <string name="bg_btn_stop">Stop / App Info</string>
+    <string name="bg_domain_prefix">Site: %1$s</string>
+    <string name="bg_status_active_now">Running / active just now</string>
+    <string name="bg_status_minutes_ago">Active %1$dm ago</string>
+    <string name="bg_status_hours_ago">Active %1$dh ago</string>
+    <string name="bg_status_browser_installed">Browser installed • No recent site captured</string>
+    <string name="bg_status_browser_recent">Browser • %1$s</string>
+    <string name="bg_empty_title">No recent background activity</string>
+    <string name="bg_empty_subtitle">Grant Usage Access or open an app/browser, then tap Refresh</string>
+
+    <!-- Search & Filter Chips -->
+    <string name="search_hint">Search apps by name or package</string>
+    <string name="chip_all_apps">All Apps</string>
+    <string name="chip_limited_only">Limited Only</string>
+    <string name="chip_used_today">Used Today</string>
+
+    <!-- App Item & Formatting -->
+    <string name="usage_today_format">Used today: %1$s</string>
+    <string name="limit_set_format">Limit: %1$s</string>
+    <string name="limit_reached_format">Limit reached (%1$s)</string>
+    <string name="no_limit">No limit</string>
+    <string name="time_hours_minutes">%1$dh %2$dm</string>
+    <string name="time_minutes_only">%1$dm</string>
+    <string name="time_hours_only">%1$dh</string>
+    <string name="app_icon_desc">%1$s icon</string>
+
+    <!-- Set Limit Dialog -->
+    <string name="dialog_set_limit_title">Daily Usage Limit</string>
+    <string name="label_hours">Hours</string>
+    <string name="label_minutes">Minutes</string>
+    <string name="dialog_limit_helper">Set 0h 0m to disable the limit. When reached, opening this app returns straight to Home.</string>
+    <string name="btn_save_limit">Save Limit</string>
+    <string name="btn_reset_limit">Reset Limit</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Reset All Dialog & Feedback -->
+    <string name="dialog_reset_all_title">Reset All App Limits?</string>
+    <string name="dialog_reset_all_message">This will remove all saved daily time limits across every app. Usage statistics will not be affected.</string>
+    <string name="btn_reset_all_confirm">Reset All</string>
+    <string name="toast_limit_saved">Limit saved for %1$s</string>
+    <string name="toast_limit_removed">Limit removed for %1$s</string>
+    <string name="toast_all_limits_reset">All app limits have been cleared</string>
+    <string name="toast_refreshed">Refreshed usage &amp; background activity</string>
+    <string name="toast_settings_unavailable">Could not open system settings screen</string>
+
+    <!-- Empty & Loading States -->
+    <string name="empty_apps_title">No matching apps</string>
+    <string name="empty_apps_subtitle">Try clearing your search or switching the filter chip above</string>
+    <string name="safety_note">System Settings and your Default Home Launcher are automatically protected and never appear here.</string>
+    <string name="shizuku_title">Shizuku mode</string>
+    <string name="shizuku_desc">Uses ADB-level access (not full root) to keep the guard alive in the background and force-stop apps over their limit</string>
+    <string name="shizuku_not_running">Shizuku is not running. Start it in the Shizuku app.</string>
+    <string name="shizuku_no_permission">Permission not granted. Turn the switch off and on again.</string>
+    <string name="shizuku_ready">Connected</string>
+    <string name="toast_shizuku_not_running">Start Shizuku first, then turn this on again</string>
+    <string name="toast_shizuku_failed">Some Shizuku commands failed</string>
+    <string name="toast_wifi_needs_shizuku">Turn on Shizuku mode for Wi-Fi auto off to work</string>
+    <string name="toast_permissions_missing">Limit saved, but it will not work until Usage Access and Accessibility are both enabled</string>
+    <string name="mode_limit">App limit</string>
+    <string name="mode_wifi">Wi-Fi off</string>
+    <string name="dialog_wifi_title">Wi-Fi Auto Off</string>
+    <string name="dialog_wifi_helper">Set 0h 0m to disable. Wi-Fi turns off once today\'s use of this app reaches this time. Needs Shizuku mode.</string>
+    <string name="toast_wifi_saved">Wi-Fi auto off updated</string>
+</resources>

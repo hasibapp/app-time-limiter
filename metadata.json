@@ -1,0 +1,6 @@
+{
+  "name": "One Google",
+  "description": "Set daily app usage limits with instant Home-screen enforcement and manage background apps and websites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
